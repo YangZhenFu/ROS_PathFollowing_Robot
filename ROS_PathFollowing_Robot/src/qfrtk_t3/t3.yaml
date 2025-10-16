@@ -1,0 +1,15 @@
+gnss_port:  "/dev/ttyUSB0"
+gnss_Baudrate: 115200
+
+
+gpgga_enable: false
+gptra_enable: false
+bestxyza_enable: false
+Unlogall_enable: false
+
+gpgga_freq: 0.1  # 1/0.2/0.1
+gptra_freq: 0.1   
+bestxyza_freq: 0.1 
+
+
+

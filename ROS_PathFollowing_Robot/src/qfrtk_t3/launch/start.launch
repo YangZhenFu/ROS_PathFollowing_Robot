@@ -1,0 +1,10 @@
+<launch>
+
+   <node name="gnss" pkg = "qfrtk_t3" type= "gnssrtk_node" output="screen" >
+    <param name = "gnss_port" value = "/dev/ttyUSB0"/>   //设备对应的端口号
+    <param name = "gnss_module" value = "t3"/>
+    <param name = "gnss_frame_id" value = "gnss"/>
+    <param name = "enu_use" value = "0"/>  //1为ENU; 2为NED; 0为ECEF坐标
+   </node>
+
+</launch>
